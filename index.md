@@ -13,7 +13,7 @@ _Last updated / Dernière mise à jour / עדכון אחרון : December 6, 202
 Oz does not collect any personal data.
 
 - **No account, no ads, no analytics, no tracking.** Oz contains no third-party SDK and does not use the internet.
-- **Your profile** (first name, age, height, weight, goals), **your workouts, records and body measurements** are stored
+- **Your profile** (first name, sex, age, height, weight, goals), **your workouts, records and body measurements** are stored
   only on your iPhone. They are not synced to iCloud or to any server.
 - **Profile photo**: if you choose one, the system photo picker gives Oz only that photo, never access to your library.
   It is stored only on your iPhone.
@@ -34,7 +34,7 @@ Oz ne collecte aucune donnée personnelle.
 
 - **Pas de compte, pas de publicité, pas de statistiques, pas de suivi.** Oz n'intègre aucun SDK tiers et n'utilise pas
   internet.
-- **Votre profil** (prénom, âge, taille, poids, objectifs), **vos séances, records et mensurations** restent uniquement
+- **Votre profil** (prénom, sexe, âge, taille, poids, objectifs), **vos séances, records et mensurations** restent uniquement
   sur votre iPhone. Ils ne sont synchronisés ni avec iCloud ni avec aucun serveur.
 - **Photo de profil** : si vous en choisissez une, le sélecteur de photos du système ne donne à Oz que cette photo,
   jamais l'accès à votre photothèque. Elle reste uniquement sur votre iPhone.
@@ -58,7 +58,7 @@ Comme rien ne quitte votre appareil, nous n'avons aucune donnée à partager, ve
 Oz לא אוספת שום מידע אישי.
 
 - **בלי חשבון, בלי פרסומות, בלי סטטיסטיקות ובלי מעקב.** Oz לא כוללת SDK של צד שלישי ולא משתמשת באינטרנט.
-- **הפרופיל** (שם פרטי, גיל, גובה, משקל, מטרות), **האימונים, השיאים ומדידות הגוף** נשמרים רק באייפון. הם לא מסונכרנים
+- **הפרופיל** (שם פרטי, מין, גיל, גובה, משקל, מטרות), **האימונים, השיאים ומדידות הגוף** נשמרים רק באייפון. הם לא מסונכרנים
   ל-iCloud או לשום שרת.
 - **תמונת פרופיל**: אם בוחרים תמונה, בורר התמונות של המערכת מעביר ל-Oz רק את התמונה הזו, בלי גישה לספריית התמונות.
   היא נשמרת רק באייפון.
